@@ -1,0 +1,5 @@
+{
+  "name": "india-meme",
+  "owner": { "name": "zeel-codder" },
+  "plugins": [{ "name": "india-meme", "source": "./" }]
+}
